@@ -1,946 +1,324 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CVC Energía | Nuevas Concesiones</title>
-  <meta name="description" content="Plataforma de Nuevas Concesiones de CVC Energía para seguimiento de proyectos, GeoVisor territorial y SEACE en la gestión integral de concesiones eléctricas." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650;700;750;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="styles.css" />
-  <script>document.documentElement.classList.add('has-js');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07162e">
+  <meta name="description" content="Portal de CVC Energía para acceder al seguimiento de proyectos, al GeoVisor eléctrico y al Radar SEACE 2026.">
+  <title>CVC Energía | Plataformas de gestión</title>
+  <link rel="icon" href="assets/cvc-logo.png" type="image/png">
+  <link rel="preload" href="assets/hero-red-electrica.jpg" as="image" type="image/jpeg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <!-- Cursor glow -->
-  <div class="cursor-glow" aria-hidden="true"></div>
-
-  <!-- Scroll progress -->
-  <div class="scroll-progress" aria-hidden="true"></div>
-
-  <!-- Header sentinel -->
-  <span class="header-sentinel" aria-hidden="true"></span>
-
-  <!-- ===== HEADER ===== -->
-  <header class="site-header">
+  <header class="site-header" data-header>
     <div class="container header-inner">
-      <a class="brand" href="#inicio" aria-label="Ir al inicio">
-        <img src="assets/cvc-logo.png" alt="Logo CVC Energía" class="logo" />
+      <a class="brand" href="#inicio" aria-label="CVC Energía, ir al inicio">
+        <span class="brand-mark">
+          <img src="assets/cvc-logo.png" alt="CVC Energía" width="354" height="110">
+        </span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-area">Nuevas<br>Concesiones</span>
       </a>
 
-      <nav class="nav" aria-label="Navegación principal">
-        <a href="#herramientas">Herramientas</a>
-        <a href="#operacion">Operación</a>
-        <a href="#vision">Visión</a>
-        <a href="#flujo">Flujo</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" data-menu-toggle>
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal" data-nav>
+        <a href="#plataformas">Plataformas</a>
+        <a href="#geovisor">GeoVisor</a>
+        <a href="#infraestructura">Infraestructura</a>
+        <a href="#como-usar">Cómo usar</a>
       </nav>
 
-      <a class="header-cta" href="#herramientas">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-        Abrir plataforma
+      <a class="header-cta" href="https://keeping-projector-arranged-farms.trycloudflare.com/index.php" target="_blank" rel="noopener noreferrer">
+        Abrir GeoVisor <span aria-hidden="true">↗</span>
       </a>
     </div>
   </header>
 
-  <!-- ===== MAIN ===== -->
-  <main id="inicio">
-
-    <!-- ===== HERO ===== -->
-    <section class="hero" aria-label="Portada Nuevas Concesiones CVC">
-      <div class="hero-particles" aria-hidden="true">
-        <canvas id="particleCanvas"></canvas>
-      </div>
-
-      <div class="container hero-content" data-reveal>
-        <div class="hero-badge">
-          <span class="badge-dot" aria-hidden="true"></span>
-          Nuevas Concesiones · CVC Energía
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Ecosistema digital CVC Energía</p>
+          <h1 id="hero-title">Información eléctrica para <em>decidir mejor.</em></h1>
+          <p class="hero-lead">Un punto de acceso para revisar el avance de proyectos, explorar infraestructura eléctrica en el territorio y detectar oportunidades públicas en SEACE.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#plataformas">Ver plataformas <span aria-hidden="true">↓</span></a>
+            <a class="button button-glass" href="https://keeping-projector-arranged-farms.trycloudflare.com/index.php" target="_blank" rel="noopener noreferrer">Explorar GeoVisor <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-metrics" aria-label="Resumen del portal">
+            <div><strong>3</strong><span>plataformas conectadas</span></div>
+            <div><strong>Nacional</strong><span>alcance del GeoVisor</span></div>
+            <div><strong>2026</strong><span>consulta activa SEACE</span></div>
+          </div>
         </div>
 
-        <h1>
-          Centro de gestión de
-          <span class="text-electric">nuevas concesiones</span>
-        </h1>
-
-        <p class="hero-sub">
-          Centraliza seguimiento, análisis territorial con GeoVisor y procesos SEACE para sostener decisiones técnicas en distribución, transmisión y generación eléctrica.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="http://localhost:8000/" target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-            Abrir GeoVisor
+        <aside class="hero-panel reveal" aria-label="Accesos rápidos">
+          <div class="panel-heading">
+            <p>Accesos rápidos</p>
+            <span>En línea</span>
+          </div>
+          <a href="https://andrezarate2.github.io/Seguimiento-VDCH/index.html" target="_blank" rel="noopener noreferrer">
+            <span class="quick-number">01</span>
+            <span><strong>Seguimiento</strong><small>Piura y Valle del Chira</small></span>
+            <b aria-hidden="true">↗</b>
           </a>
-          <a class="btn btn-ghost" href="#herramientas">Explorar accesos</a>
-        </div>
-
-        <div class="stats-bar" data-reveal>
-          <div class="stat-item">
-            <span class="stat-value" data-count="3">3</span>
-            <span class="stat-label">Módulos activos</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value" data-count="2">2</span>
-            <span class="stat-label">Regiones</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">24/7</span>
-            <span class="stat-label">Disponibilidad</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">GIS</span>
-            <span class="stat-label">Análisis territorial</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Dark UI Mockup -->
-      <div class="container hero-interface" data-reveal>
-        <div class="surface-window mag-3d">
-          <div class="surface-topbar" aria-hidden="true">
-            <span class="dot"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
-            <span class="window-title">cvc-concesiones.workspace</span>
-          </div>
-
-          <div class="surface-grid">
-            <article class="surface-panel surface-panel-main mag-3d">
-              <span class="panel-label">Centro operativo</span>
-              <h2>Nuevas Concesiones</h2>
-              <p>Vista central para coordinar territorio, documentos y seguimiento de concesiones eléctricas.</p>
-              <div class="surface-lines" aria-hidden="true">
-                <i></i><i></i><i></i>
-              </div>
-            </article>
-
-            <article class="surface-panel mag-3d">
-              <span class="panel-label">GeoVisor</span>
-              <span class="panel-value">Análisis territorial</span>
-            </article>
-
-            <article class="surface-panel mag-3d">
-              <span class="panel-label">SEACE</span>
-              <span class="panel-value">Procesos y contratos</span>
-            </article>
-
-            <article class="surface-panel surface-panel-wide mag-3d">
-              <span class="panel-label">Seguimiento</span>
-              <span class="panel-value">Piura · Valle de Chicama</span>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== VIDEO ===== -->
-    <section class="section video-section" aria-label="Video de infraestructura">
-      <div class="container video-layout">
-        <div data-reveal>
-          <span class="section-kicker">Infraestructura</span>
-          <h2 class="section-title">Visualiza la red eléctrica en acción</h2>
-          <p class="section-sub">Explora la infraestructura de transmisión y distribución eléctrica asociada a las concesiones en evaluación. Haz click para ampliar.</p>
-        </div>
-
-        <button class="video-card mag-3d" type="button" data-video-open aria-label="Ampliar video de infraestructura">
-          <div class="video-carousel" data-video-carousel>
-            <video class="is-active" muted playsinline preload="metadata" poster="https://cdn.pixabay.com/video/2023/10/19/185732-876232650_tiny.jpg" data-carousel-video data-video-title="Transmisión eléctrica" data-video-caption="Estructuras y líneas de alta tensión en evaluación territorial.">
-              <source src="https://cdn.pixabay.com/video/2023/10/19/185732-876232650_tiny.mp4" type="video/mp4" />
-            </video>
-            <video muted playsinline preload="metadata" poster="assets/torre-electrica.jpg" data-carousel-video data-video-title="Corredores eléctricos" data-video-caption="Recorrido técnico por infraestructura de red y puntos de conexión.">
-              <source src="https://videos.pexels.com/video-files/856966/856966-hd_1280_720_30fps.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <span class="video-meta">
-            <strong data-video-title>Transmisión eléctrica</strong>
-            <small data-video-caption>Estructuras y líneas de alta tensión en evaluación territorial.</small>
-          </span>
-          <span class="video-dots" aria-hidden="true">
-            <i class="is-active" data-video-dot></i>
-            <i data-video-dot></i>
-          </span>
-          <span class="video-chip">Ver en grande</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- ===== ACCESOS ===== -->
-    <section class="section section-alt" id="herramientas" aria-label="Herramientas principales">
-      <div class="container">
-        <div class="section-header centered" data-reveal>
-          <span class="section-kicker">Herramientas</span>
-          <h2 class="section-title">Accesos directos al ecosistema</h2>
-          <p class="section-sub" style="margin-left:auto;margin-right:auto;">Tres entradas operativas para territorio, avance de proyectos y gestión documental de concesiones eléctricas.</p>
-        </div>
-
-        <div class="access-grid" data-stagger>
-          <article class="access-card mag-3d">
-            <div class="card-icon card-icon-amber">📊</div>
-            <h2>Seguimiento Piura</h2>
-            <p>Estados, avance y trazabilidad de proyectos de concesiones priorizados en la región Piura y Valle de Chicama.</p>
-            <a class="card-link" href="https://andrezarate2.github.io/Seguimiento-VDCH/index.html" target="_blank" rel="noopener noreferrer">Ingresar</a>
-          </article>
-
-          <article class="access-card featured mag-3d">
-            <div class="card-icon card-icon-blue">🗺️</div>
-            <h2>GeoVisor CVC</h2>
-            <p>Análisis territorial con capas GIS, ubicación de subestaciones, líneas de transmisión e infraestructura eléctrica.</p>
-            <a class="card-link" href="http://localhost:8000/" target="_blank" rel="noopener noreferrer">Abrir GeoVisor</a>
-          </article>
-
-          <article class="access-card mag-3d">
-            <div class="card-icon card-icon-green">📄</div>
-            <h2>SEACE</h2>
-            <p>Consulta de procesos de contratación, expedientes técnicos y documentación de soporte para concesiones.</p>
-            <a class="card-link" href="http://localhost:8001/" target="_blank" rel="noopener noreferrer">Abrir SEACE</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== BUILDER ===== -->
-    <section class="section builder-section" style="position:relative;overflow:hidden;">
-      <div class="container builder-layout">
-        <div data-reveal>
-          <span class="section-kicker">Plataforma</span>
-          <h2 class="section-title">Módulos integrados para concesiones</h2>
-          <p class="section-sub">La plataforma conecta análisis territorial, seguimiento operativo y gestión documental en un solo punto de acceso para la toma de decisiones.</p>
-        </div>
-
-        <div class="builder-board" data-reveal>
-          <div class="builder-main mag-3d">
-            <div class="builder-toolbar">
-              <span class="t-label">CVC · Nuevas Concesiones</span>
-              <strong>3 módulos activos</strong>
-            </div>
-            <div class="builder-grid">
-              <article>
-                <span class="g-label">Herramientas</span>
-                <strong class="g-value">3 accesos</strong>
-              </article>
-              <article>
-                <span class="g-label">Territorial</span>
-                <strong class="g-value">GIS activo</strong>
-              </article>
-              <article>
-                <span class="g-label">Estado</span>
-                <strong class="g-value">En operación</strong>
-              </article>
-            </div>
-          </div>
-
-          <div class="dim-stack" aria-label="Capas del sistema">
-            <span>Territorio</span>
-            <span>Red eléctrica</span>
-            <span>Subestaciones</span>
-            <span>Seguimiento</span>
-            <span>SEACE</span>
-            <span>GeoVisor</span>
-            <span>CVC Energía</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== SECUENCIA ===== -->
-    <section class="section section-alt seq-section" style="position:relative;overflow:hidden;" aria-label="Secuencia visual">
-      <div class="container seq-layout">
-        <div class="seq-sticky" data-reveal>
-          <span class="section-kicker">Red eléctrica</span>
-          <h2 class="section-title">Concesiones visualizadas capa por capa</h2>
-          <p class="section-sub">Cada módulo representa una capa del sistema eléctrico: desde la infraestructura física hasta la documentación contractual.</p>
-
-          <div class="seq-console" aria-hidden="true">
-            <span class="console-prompt" id="typewriterTarget">cvc.concesiones.sync()</span>
-            <strong class="console-output">consulta operativa verificada</strong>
-            <div class="module-checklist">
-              <span><i></i> GeoVisor: capas territoriales</span>
-              <span><i></i> Seguimiento: hitos y responsables</span>
-              <span><i></i> SEACE: procesos y expedientes</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="seq-rail">
-          <article class="seq-card mag-3d" data-reveal>
-            <div class="seq-media">
-              <img src="assets/paneles-solares.jpg" width="1920" height="1180" alt="Infraestructura energetica renovable asociada a concesiones" loading="lazy" />
-            </div>
-            <div class="seq-body">
-              <span class="card-label">Infraestructura</span>
-              <h3>Generación y red de soporte</h3>
-              <p>Referencia visual para evaluar capacidad, entorno y expansión técnica de nuevas concesiones.</p>
-            </div>
-          </article>
-
-          <article class="seq-card mag-3d" data-reveal>
-            <div class="seq-media">
-              <img src="assets/torre-electrica.jpg" width="550" height="550" alt="Torre de transmisión eléctrica" loading="lazy" />
-            </div>
-            <div class="seq-body">
-              <span class="card-label">Transmisión</span>
-              <h3>Torres y puntos de conexión</h3>
-              <p>Ubicación de torres de alta tensión, alimentadores y puntos de enlace en las zonas de concesión.</p>
-            </div>
-          </article>
-
-          <article class="seq-card mag-3d" data-reveal>
-            <div class="seq-media">
-              <img src="assets/energia-eolica.jpg" width="746" height="419" alt="Parque eólico" loading="lazy" />
-            </div>
-            <div class="seq-body">
-              <span class="card-label">Generación</span>
-              <h3>Fuentes de energía renovable</h3>
-              <p>Infraestructura de generación eólica y solar asociada al portafolio de concesiones de CVC Energía.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== OPERACIONES ===== -->
-    <section class="section" id="operacion">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="section-kicker">Operación</span>
-          <h2 class="section-title">Centro operativo para concesiones eléctricas</h2>
-          <p class="section-sub">Consulta territorio, avance de proyectos, red eléctrica y documentación de soporte desde un solo punto de entrada.</p>
-        </div>
-
-        <div class="ops-grid" data-stagger>
-          <article class="op-card op-hero">
-            <img src="assets/torre-electrica.jpg" width="550" height="550" alt="Torre de transmisión eléctrica" loading="lazy" />
-            <div style="position:relative;z-index:2;">
-              <span class="card-label">Red eléctrica</span>
-              <h3>Líneas, alimentadores y puntos de enlace</h3>
-              <p>Infraestructura de transmisión y distribución asociada a cada zona de concesión en evaluación.</p>
-            </div>
-          </article>
-
-          <article class="op-card">
-            <span class="card-label">Territorio</span>
-            <h3>Análisis espacial</h3>
-            <p>Capas GIS, zonas de influencia, servidumbres y referencias de ubicación para cada concesión.</p>
-          </article>
-
-          <article class="op-card">
-            <span class="card-label">Seguimiento</span>
-            <h3>Estado de proyectos</h3>
-            <p>Hitos, responsables, pendientes y señales de avance de cada concesión en curso.</p>
-          </article>
-
-          <article class="op-card">
-            <span class="card-label">Documentación</span>
-            <h3>Expedientes y contratos</h3>
-            <p>Procesos SEACE, expedientes técnicos y documentación contractual de respaldo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 3D SPATIAL ===== -->
-    <section class="section section-alt" id="espacial" aria-label="Escena 3D">
-      <div class="container spatial-layout">
-        <div data-reveal>
-          <span class="section-kicker">Visualización 3D</span>
-          <h2 class="section-title">Infraestructura en profundidad</h2>
-          <p class="section-sub">Las imágenes de infraestructura eléctrica se organizan como planos 3D interactivos para una lectura más dinámica del territorio y la red de concesiones.</p>
-          <a class="btn btn-light" href="#flujo" style="margin-top:28px;">Ver flujo operativo</a>
-        </div>
-
-        <div class="spatial-stage" data-reveal>
-          <canvas id="energyScene" aria-label="Escena 3D de infraestructura eléctrica"></canvas>
-          <div class="spatial-fallback" aria-hidden="true">
-            <figure class="spatial-plane plane-transmission">
-              <img src="assets/torre-electrica.jpg" alt="" loading="lazy" />
-              <figcaption>Transmisión</figcaption>
-            </figure>
-            <figure class="spatial-plane plane-generation">
-              <img src="assets/paneles-solares.jpg" alt="" loading="lazy" />
-              <figcaption>Generación</figcaption>
-            </figure>
-            <figure class="spatial-plane plane-territory">
-              <img src="assets/energia-eolica.jpg" alt="" loading="lazy" />
-              <figcaption>Territorio</figcaption>
-            </figure>
-            <div class="spatial-readout">
-              <span>Capas activas</span>
-              <strong>Red · Territorio · Expediente</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== VISIÓN ===== -->
-    <section class="section" id="vision">
-      <div class="container vision-grid">
-        <div data-reveal>
-          <span class="section-kicker">Visión</span>
-          <h2 class="section-title">Decisiones informadas para cada concesión</h2>
-          <p class="section-sub">La plataforma organiza tres entradas operativas para que el equipo técnico acceda directamente al módulo que necesita sin saturar la vista.</p>
-          <a class="btn btn-accent" href="http://localhost:8000/" target="_blank" rel="noopener noreferrer" style="margin-top:28px;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-            Ir al GeoVisor
+          <a href="https://keeping-projector-arranged-farms.trycloudflare.com/index.php" target="_blank" rel="noopener noreferrer">
+            <span class="quick-number">02</span>
+            <span><strong>GeoVisor CVC</strong><small>Territorio e infraestructura</small></span>
+            <b aria-hidden="true">↗</b>
           </a>
-        </div>
-
-        <div class="vision-media" data-reveal>
-          <figure class="photo-card photo-lg">
-            <img src="assets/energia-eolica.jpg" width="746" height="419" alt="Parque eólico en zona de concesión" loading="lazy" />
-          </figure>
-          <figure class="photo-card photo-sm">
-            <img src="assets/torre-electrica.jpg" width="550" height="550" alt="Torre de alta tensión" loading="lazy" />
-          </figure>
-        </div>
+          <a href="https://andrezarate2.github.io/RadarSEACE/?year=2026" target="_blank" rel="noopener noreferrer">
+            <span class="quick-number">03</span>
+            <span><strong>Radar SEACE</strong><small>Procesos del año 2026</small></span>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <p class="panel-note">Los enlaces se abren en una nueva pestaña.</p>
+        </aside>
       </div>
+      <a class="scroll-cue" href="#plataformas" aria-label="Continuar a las plataformas"><span></span> Descubrir</a>
     </section>
 
-    <!-- ===== CRITERIOS ===== -->
-    <section class="section section-alt">
-      <div class="container criteria-layout">
-        <div class="criteria-visual" data-reveal>
-          <img src="assets/paneles-solares.jpg" width="1920" height="1180" alt="Paneles solares e infraestructura de generación" loading="lazy" />
-          <div class="criteria-overlay">
-            <span class="o-label">Evaluación integrada</span>
-            <p>Territorio, red eléctrica y gestión documental en una misma plataforma de consulta.</p>
-          </div>
-        </div>
-
-        <div data-reveal>
-          <h2 class="section-title">Criterios de evaluación por concesión</h2>
-          <div class="criteria-list">
-            <article>
-              <span class="l-label">Territorio</span>
-              <div>
-                <h3>Ubicación y entorno</h3>
-                <p>Coordenadas, zonas cercanas, accesos, servidumbres, interferencias y referencias de campo.</p>
-              </div>
-            </article>
-            <article>
-              <span class="l-label">Red</span>
-              <div>
-                <h3>Infraestructura asociada</h3>
-                <p>Líneas de transmisión, subestaciones, puntos de conexión y rutas de expansión eléctrica.</p>
-              </div>
-            </article>
-            <article>
-              <span class="l-label">Evidencia</span>
-              <div>
-                <h3>Seguimiento y documentación</h3>
-                <p>Hitos, responsables, expedientes SEACE y documentos contractuales de cada concesión.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== FLUJO ===== -->
-    <section class="section" id="flujo">
+    <section class="section platforms" id="plataformas" aria-labelledby="platforms-title">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="section-kicker">Proceso</span>
-          <h2 class="section-title">Flujo de trabajo operativo</h2>
-          <p class="section-sub">Un recorrido en tres pasos para ir del análisis territorial al seguimiento y la sustentación documental de cada concesión.</p>
-        </div>
-
-        <div class="flow-grid" data-stagger>
-          <article class="flow-card">
-            <div class="step-num">1</div>
-            <span class="card-label">Territorio</span>
-            <h3>Ubicar</h3>
-            <p>Revisa capas GIS, referencias geográficas, servidumbres y zonas de expansión eléctrica.</p>
-          </article>
-          <article class="flow-card">
-            <div class="step-num">2</div>
-            <span class="card-label">Proyecto</span>
-            <h3>Seguir</h3>
-            <p>Consulta estados, hitos, responsables y avance de cada concesión en evaluación.</p>
-          </article>
-          <article class="flow-card">
-            <div class="step-num">3</div>
-            <span class="card-label">Proceso</span>
-            <h3>Sustentar</h3>
-            <p>Accede a expedientes SEACE, documentación contractual y evidencia de soporte.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== CTA ===== -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="cta-banner" data-reveal>
+        <div class="section-intro reveal">
           <div>
-            <h2>Accesos listos para trabajo diario</h2>
-            <p>Utiliza esta plataforma como punto de entrada a los módulos operativos de nuevas concesiones de CVC Energía.</p>
+            <p class="kicker">Portal de plataformas</p>
+            <h2 id="platforms-title">Tres herramientas.<br><span>Una visión integral.</span></h2>
           </div>
-          <div class="cta-actions">
-            <a class="btn btn-light" href="https://andrezarate2.github.io/Seguimiento-VDCH/index.html" target="_blank" rel="noopener noreferrer">Seguimiento</a>
-            <a class="btn btn-primary" href="http://localhost:8000/" target="_blank" rel="noopener noreferrer">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-              GeoVisor
-            </a>
-            <a class="btn btn-light" href="http://localhost:8001/" target="_blank" rel="noopener noreferrer">SEACE</a>
-          </div>
+          <p>Cada plataforma responde a una necesidad concreta: controlar el avance, comprender el territorio o encontrar nuevos procesos.</p>
+        </div>
+
+        <div class="platform-grid">
+          <article class="platform-card card-follow reveal">
+            <div class="card-topline"><span>01</span><span>Gestión de proyectos</span></div>
+            <div class="card-symbol" aria-hidden="true">%</div>
+            <h3>Seguimiento de proyectos</h3>
+            <p>Consulta hitos, responsables, porcentajes de avance y alertas de los proyectos priorizados en Piura y Valle del Chira.</p>
+            <ul>
+              <li>Avance consolidado</li>
+              <li>Hitos y pendientes</li>
+              <li>Visión por proyecto</li>
+            </ul>
+            <a href="https://andrezarate2.github.io/Seguimiento-VDCH/index.html" target="_blank" rel="noopener noreferrer">Ingresar a Seguimiento <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="platform-card card-geo reveal">
+            <div class="card-topline"><span>02</span><span>Análisis territorial</span></div>
+            <div class="card-symbol" aria-hidden="true">⌖</div>
+            <h3>GeoVisor CVC</h3>
+            <p>Explora concesiones de distribución y consulta infraestructura eléctrica de referencia con cobertura nacional.</p>
+            <ul>
+              <li>Concesiones de distribución</li>
+              <li>Redes y subestaciones</li>
+              <li>Centrales de generación</li>
+            </ul>
+            <a href="https://keeping-projector-arranged-farms.trycloudflare.com/index.php" target="_blank" rel="noopener noreferrer">Abrir GeoVisor <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="platform-card card-seace reveal">
+            <div class="card-topline"><span>03</span><span>Contratación pública</span></div>
+            <div class="card-symbol" aria-hidden="true">◎</div>
+            <h3>Radar SEACE 2026</h3>
+            <p>Identifica y revisa procesos de contratación pública vinculados con energía, infraestructura y servicios relacionados.</p>
+            <ul>
+              <li>Búsqueda focalizada</li>
+              <li>Procesos del 2026</li>
+              <li>Acceso directo a oportunidades</li>
+            </ul>
+            <a href="https://andrezarate2.github.io/RadarSEACE/?year=2026" target="_blank" rel="noopener noreferrer">Consultar Radar SEACE <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
       </div>
     </section>
 
+    <section class="section geo-section" id="geovisor" aria-labelledby="geo-title">
+      <div class="container geo-layout">
+        <div class="geo-copy reveal">
+          <p class="kicker kicker-light">GeoVisor CVC</p>
+          <h2 id="geo-title">El sistema eléctrico,<br><span>capa por capa.</span></h2>
+          <p class="geo-lead">Una lectura territorial clara para ubicar las concesiones de distribución y reconocer los principales activos eléctricos del país.</p>
+
+          <div class="accuracy-note">
+            <span aria-hidden="true">i</span>
+            <p><strong>Alcance preciso:</strong> el GeoVisor muestra concesiones de distribución. No presenta concesiones de generación ni de transmisión; sí muestra redes de transmisión, centrales de generación y subestaciones a nivel nacional.</p>
+          </div>
+
+          <a class="button button-primary" href="https://keeping-projector-arranged-farms.trycloudflare.com/index.php" target="_blank" rel="noopener noreferrer">Abrir mapa interactivo <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="layer-board reveal" aria-label="Capas disponibles en el GeoVisor">
+          <div class="board-header">
+            <div><i></i><i></i><i></i></div>
+            <span>Capas disponibles</span>
+            <b>Nacional</b>
+          </div>
+          <ol class="layer-list">
+            <li>
+              <span class="layer-index">01</span>
+              <span class="layer-swatch swatch-area" aria-hidden="true"></span>
+              <span><strong>Concesiones de distribución</strong><small>Áreas concesionadas visibles en el territorio</small></span>
+              <span class="layer-status">Concesión</span>
+            </li>
+            <li>
+              <span class="layer-index">02</span>
+              <span class="layer-swatch swatch-line" aria-hidden="true"></span>
+              <span><strong>Redes de transmisión</strong><small>Trazado de líneas eléctricas a nivel nacional</small></span>
+              <span class="layer-status">Infraestructura</span>
+            </li>
+            <li>
+              <span class="layer-index">03</span>
+              <span class="layer-swatch swatch-plant" aria-hidden="true"></span>
+              <span><strong>Centrales de generación</strong><small>Ubicación de centrales en todo el país</small></span>
+              <span class="layer-status">Infraestructura</span>
+            </li>
+            <li>
+              <span class="layer-index">04</span>
+              <span class="layer-swatch swatch-node" aria-hidden="true"><img src="assets/icono-subestacion.png" alt="" width="19" height="19"></span>
+              <span><strong>Subestaciones eléctricas</strong><small>Nodos del sistema eléctrico nacional</small></span>
+              <span class="layer-status">Infraestructura</span>
+            </li>
+          </ol>
+          <div class="board-footer"><span></span> Selecciona o desactiva capas dentro del visor</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section infrastructure" id="infraestructura" aria-labelledby="infra-title">
+      <div class="container">
+        <div class="section-intro compact reveal">
+          <div>
+            <p class="kicker">Panorama energético</p>
+            <h2 id="infra-title">Infraestructura que<br><span>conecta al país.</span></h2>
+          </div>
+          <p>Transmisión, generación renovable y subestaciones forman parte del contexto que el GeoVisor permite reconocer a escala nacional.</p>
+        </div>
+
+        <div class="photo-story">
+          <figure class="photo-main reveal">
+            <img src="assets/paneles-solares.jpg" alt="Campo de paneles solares para generación eléctrica" width="1920" height="1180" loading="lazy">
+            <figcaption><span>Generación</span><strong>Energía que diversifica la matriz</strong></figcaption>
+          </figure>
+          <figure class="photo-side photo-tower reveal">
+            <img src="assets/torre-electrica.jpg" alt="Torre y líneas de transmisión eléctrica" width="550" height="550" loading="lazy">
+            <figcaption><span>Transmisión</span><strong>Redes que articulan el territorio</strong></figcaption>
+          </figure>
+          <figure class="photo-side photo-wind reveal">
+            <img src="assets/energia-eolica.jpg" alt="Parque eólico en operación" width="746" height="419" loading="lazy">
+            <figcaption><span>Renovables</span><strong>Activos de generación a nivel nacional</strong></figcaption>
+          </figure>
+        </div>
+
+        <div class="energy-facts reveal">
+          <article><span>01</span><div><strong>Territorio</strong><p>Ubica concesiones de distribución dentro de su contexto geográfico.</p></div></article>
+          <article><span>02</span><div><strong>Conectividad</strong><p>Reconoce redes de transmisión y subestaciones del sistema nacional.</p></div></article>
+          <article><span>03</span><div><strong>Generación</strong><p>Identifica la ubicación de centrales eléctricas en el país.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section workflow" id="como-usar" aria-labelledby="workflow-title">
+      <div class="container workflow-layout">
+        <div class="workflow-copy reveal">
+          <p class="kicker">Una puerta de entrada</p>
+          <h2 id="workflow-title">Elige la herramienta según tu tarea.</h2>
+          <p>El portal reduce la búsqueda dispersa y dirige al equipo hacia la plataforma adecuada en pocos segundos.</p>
+        </div>
+
+        <div class="workflow-list">
+          <a class="workflow-item reveal" href="https://andrezarate2.github.io/Seguimiento-VDCH/index.html" target="_blank" rel="noopener noreferrer">
+            <span>Controlar</span>
+            <div><strong>Revisa el avance de los proyectos</strong><p>Indicadores, hitos, responsables y pendientes.</p></div>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <a class="workflow-item reveal" href="https://keeping-projector-arranged-farms.trycloudflare.com/index.php" target="_blank" rel="noopener noreferrer">
+            <span>Comprender</span>
+            <div><strong>Analiza el contexto territorial</strong><p>Concesiones de distribución e infraestructura nacional.</p></div>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <a class="workflow-item reveal" href="https://andrezarate2.github.io/RadarSEACE/?year=2026" target="_blank" rel="noopener noreferrer">
+            <span>Detectar</span>
+            <div><strong>Encuentra procesos y oportunidades</strong><p>Consulta especializada del Radar SEACE 2026.</p></div>
+            <b aria-hidden="true">↗</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div>
+            <p class="kicker kicker-light">Empieza a explorar</p>
+            <h2 id="cta-title">Toda la información.<br>Un solo punto de acceso.</h2>
+          </div>
+          <div class="cta-buttons">
+            <a class="button button-primary" href="https://keeping-projector-arranged-farms.trycloudflare.com/index.php" target="_blank" rel="noopener noreferrer">Abrir GeoVisor <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="https://andrezarate2.github.io/RadarSEACE/?year=2026" target="_blank" rel="noopener noreferrer">Consultar SEACE <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- ===== VIDEO MODAL ===== -->
-  <div class="video-modal" data-video-modal hidden>
-    <button class="vm-backdrop" type="button" data-video-close aria-label="Cerrar video"></button>
-    <div class="vm-panel" role="dialog" aria-modal="true" aria-label="Video ampliado de infraestructura eléctrica">
-      <button class="vm-close" type="button" data-video-close aria-label="Cerrar">✕ Cerrar</button>
-      <video controls playsinline preload="metadata" poster="https://cdn.pixabay.com/video/2023/10/19/185732-876232650_tiny.jpg">
-        <source src="https://cdn.pixabay.com/video/2023/10/19/185732-876232650_tiny.mp4" type="video/mp4" />
-      </video>
-    </div>
-  </div>
-
-  <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <img src="assets/cvc-logo.png" alt="Logo CVC Energía" class="footer-logo" />
-      <p>© <span id="year"></span> CVC Energía · Consorcio Eléctrico de Villacurí S.A.C. · Nuevas Concesiones</p>
+      <a class="footer-brand" href="#inicio" aria-label="CVC Energía, volver al inicio">
+        <img src="assets/cvc-logo.png" alt="CVC Energía" width="354" height="110">
+      </a>
+      <p>Plataformas para el análisis y la gestión de nuevas concesiones.</p>
+      <p>© <span data-year></span> CVC Energía</p>
     </div>
   </footer>
 
-  <!-- ==================================================================
-       JAVASCRIPT
-       ================================================================== -->
   <script>
-    /* Utilities */
-    const $ = (s, c = document) => c.querySelector(s);
-    const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-    const motionOK = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const finePtr = window.matchMedia('(pointer: fine)').matches;
+    const header = document.querySelector('[data-header]');
+    const menuButton = document.querySelector('[data-menu-toggle]');
+    const nav = document.querySelector('[data-nav]');
 
-    /* Year */
-    const y = $('#year');
-    if (y) y.textContent = new Date().getFullYear();
+    const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 24);
+    updateHeader();
+    window.addEventListener('scroll', updateHeader, { passive: true });
 
-    /* Scroll progress fallback */
-    if (!CSS.supports('animation-timeline', 'scroll()')) {
-      const bar = $('.scroll-progress');
-      if (bar) {
-        const updateProgress = () => {
-          const s = document.documentElement.scrollTop;
-          const h = document.documentElement.scrollHeight - window.innerHeight;
-          bar.style.transform = `scaleX(${h > 0 ? s / h : 0})`;
-          requestAnimationFrame(updateProgress);
-        };
-        requestAnimationFrame(updateProgress);
-      }
-    }
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('is-open', !open);
+      document.body.classList.toggle('menu-open', !open);
+    });
 
-    /* Header scroll */
-    const hdr = $('.site-header');
-    const sentinel = $('.header-sentinel');
-    if (hdr && sentinel && 'IntersectionObserver' in window) {
-      new IntersectionObserver(([e]) => {
-        hdr.classList.toggle('is-scrolled', !e.isIntersecting);
-      }, { rootMargin: '-80px 0px 0px 0px', threshold: 0 }).observe(sentinel);
-    }
+    nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      menuButton.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('is-open');
+      document.body.classList.remove('menu-open');
+    }));
 
-    /* Scroll reveal */
-    if (motionOK && 'IntersectionObserver' in window) {
-      const obs = new IntersectionObserver((entries) => {
-        entries.forEach(e => {
-          if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); }
+    document.querySelectorAll('[data-year]').forEach((node) => {
+      node.textContent = new Date().getFullYear();
+    });
+
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
         });
-      }, { threshold: 0.1 });
-      $$('[data-reveal], [data-stagger]').forEach(el => obs.observe(el));
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px' });
+      revealItems.forEach((item) => observer.observe(item));
     } else {
-      $$('[data-reveal], [data-stagger]').forEach(el => el.classList.add('is-visible'));
-    }
-
-    /* Cursor glow */
-    if (finePtr && motionOK) {
-      const glow = $('.cursor-glow');
-      if (glow) {
-        let gx = 0, gy = 0, cx = 0, cy = 0;
-        document.addEventListener('pointermove', e => { gx = e.clientX; gy = e.clientY; }, { passive: true });
-        (function anim() {
-          cx += (gx - cx) * 0.07;
-          cy += (gy - cy) * 0.07;
-          glow.style.transform = `translate(${cx - 250}px, ${cy - 250}px)`;
-          requestAnimationFrame(anim);
-        })();
-      }
-    }
-
-    /* Magnetic 3D */
-    if (finePtr && motionOK) {
-      $$('.mag-3d').forEach(item => {
-        const strong = item.classList.contains('surface-window') || item.classList.contains('video-card');
-        const d = strong ? 1 : 0.38;
-
-        item.addEventListener('pointermove', e => {
-          const r = item.getBoundingClientRect();
-          const x = ((e.clientX - r.left) / r.width - 0.5) * 2;
-          const y = ((e.clientY - r.top) / r.height - 0.5) * 2;
-          item.style.setProperty('--mx', `${x * 9 * d}px`);
-          item.style.setProperty('--my', `${y * 7 * d}px`);
-          item.style.setProperty('--ry', `${x * 5 * d}deg`);
-          item.style.setProperty('--rx', `${y * -4 * d}deg`);
-
-          if (item.classList.contains('access-card')) {
-            item.style.setProperty('--glow-x', `${((e.clientX - r.left) / r.width) * 100}%`);
-            item.style.setProperty('--glow-y', `${((e.clientY - r.top) / r.height) * 100}%`);
-          }
-        }, { passive: true });
-
-        item.addEventListener('pointerleave', () => {
-          item.style.setProperty('--mx', '0px');
-          item.style.setProperty('--my', '0px');
-          item.style.setProperty('--ry', '0deg');
-          item.style.setProperty('--rx', '0deg');
-        }, { passive: true });
-      });
-    }
-
-    /* Smooth video carousel */
-    let activeCarouselVideo = null;
-    $$('[data-video-carousel]').forEach(carousel => {
-      const videos = $$('[data-carousel-video]', carousel);
-      const card = carousel.closest('[data-video-open]');
-      const titleTarget = card?.querySelector('.video-meta [data-video-title]');
-      const captionTarget = card?.querySelector('.video-meta [data-video-caption]');
-      const dots = $$('[data-video-dot]', card);
-      let activeIndex = 0;
-
-      const syncCopy = video => {
-        if (titleTarget) titleTarget.textContent = video.dataset.videoTitle || 'Infraestructura electrica';
-        if (captionTarget) captionTarget.textContent = video.dataset.videoCaption || 'Visualizacion de la red electrica en evaluacion.';
-      };
-
-      const setActiveVideo = nextIndex => {
-        if (!videos.length) return;
-        const next = ((nextIndex % videos.length) + videos.length) % videos.length;
-        videos.forEach((video, index) => {
-          const isActive = index === next;
-          video.classList.toggle('is-active', isActive);
-          video.setAttribute('aria-hidden', isActive ? 'false' : 'true');
-          if (isActive) {
-            activeCarouselVideo = video;
-            syncCopy(video);
-            if (motionOK) {
-              video.currentTime = 0;
-              video.play().catch(() => {});
-            }
-          } else {
-            video.pause();
-          }
-        });
-        dots.forEach((dot, index) => dot.classList.toggle('is-active', index === next));
-        activeIndex = next;
-      };
-
-      videos.forEach((video, index) => {
-        video.addEventListener('ended', () => setActiveVideo(index + 1));
-        video.addEventListener('error', () => {
-          if (index === activeIndex && videos.length > 1) setActiveVideo(index + 1);
-        });
-      });
-
-      setActiveVideo(0);
-      if (motionOK && videos.length > 1) {
-        setInterval(() => setActiveVideo(activeIndex + 1), 9500);
-      }
-    });
-
-    /* Video Modal */
-    const vm = $('[data-video-modal]');
-    const vmVid = vm?.querySelector('video');
-
-    const openVM = event => {
-      if (!vm) return;
-      const trigger = event?.currentTarget;
-      const sourceVideo = activeCarouselVideo || trigger?.querySelector('[data-carousel-video].is-active') || trigger?.querySelector('video');
-      const selectedSrc = sourceVideo?.currentSrc || sourceVideo?.querySelector('source')?.src;
-      const modalSource = vmVid?.querySelector('source');
-      if (vmVid && modalSource && selectedSrc) {
-        modalSource.src = selectedSrc;
-        vmVid.poster = sourceVideo?.poster || vmVid.poster;
-        vmVid.load();
-      }
-      vm.hidden = false;
-      requestAnimationFrame(() => vm.classList.add('is-open'));
-      if (vmVid) { vmVid.currentTime = 0; vmVid.play().catch(() => {}); }
-    };
-
-    const closeVM = () => {
-      if (!vm) return;
-      vm.classList.remove('is-open');
-      if (vmVid) vmVid.pause();
-      setTimeout(() => { vm.hidden = true; }, motionOK ? 350 : 0);
-    };
-
-    $$('[data-video-open]').forEach(b => b.addEventListener('click', openVM));
-    $$('[data-video-close]').forEach(b => b.addEventListener('click', closeVM));
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && vm && !vm.hidden) closeVM();
-    });
-
-    /* Typewriter */
-    if (motionOK) {
-      const tt = $('#typewriterTarget');
-      if (tt) {
-        const cmds = [
-          'cvc.concesiones.sync()',
-          'cvc.geovisor.cargarCapas()',
-          'cvc.seace.consultarProcesos()',
-          'cvc.seguimiento.actualizarHitos()',
-          'cvc.red.verificarEnlaces()',
-          'cvc.territorio.analizarZonas()',
-        ];
-        let ci = 0;
-
-        function tw(text, el, cb) {
-          el.textContent = '';
-          let i = 0;
-          const iv = setInterval(() => {
-            el.textContent += text[i++];
-            if (i >= text.length) { clearInterval(iv); if (cb) setTimeout(cb, 2200); }
-          }, 50);
-        }
-
-        function cycle() {
-          tw(cmds[ci], tt, () => { ci = (ci + 1) % cmds.length; cycle(); });
-        }
-
-        const typeObserver = new IntersectionObserver(([e]) => {
-          if (e.isIntersecting) {
-            cycle();
-            typeObserver.disconnect();
-          }
-        }, { threshold: 0.3 });
-        typeObserver.observe(tt);
-      }
-    }
-
-    /* Particle system · Electric Grid */
-    if (motionOK) {
-      const cvs = $('#particleCanvas');
-      if (cvs) {
-        const ctx = cvs.getContext('2d');
-        let W, H, mx = -1e3, my = -1e3;
-        const pts = [];
-        const N = 80;
-        const CONN = 150;
-        const MR = 200;
-
-        class P {
-          constructor() { this.init(); }
-          init() {
-            this.x = Math.random() * (W || innerWidth);
-            this.y = Math.random() * (H || innerHeight);
-            this.vx = (Math.random() - 0.5) * 0.35;
-            this.vy = (Math.random() - 0.5) * 0.35;
-            this.r = Math.random() * 2 + 1;
-            this.br = this.r;
-            // Electric blue tones
-            const hue = 195 + Math.random() * 20;
-            const sat = 80 + Math.random() * 20;
-            const lit = 55 + Math.random() * 20;
-            this.hsl = `${hue},${sat}%,${lit}%`;
-          }
-          update() {
-            this.x += this.vx;
-            this.y += this.vy;
-            if (this.x < 0 || this.x > W) this.vx *= -1;
-            if (this.y < 0 || this.y > H) this.vy *= -1;
-
-            const dx = mx - this.x, dy = my - this.y;
-            const dist = Math.sqrt(dx * dx + dy * dy);
-            if (dist < MR) {
-              const f = (1 - dist / MR) * 0.012;
-              this.vx += dx * f;
-              this.vy += dy * f;
-              this.r = this.br + (1 - dist / MR) * 2.5;
-            } else {
-              this.r += (this.br - this.r) * 0.04;
-            }
-            this.vx *= 0.99;
-            this.vy *= 0.99;
-          }
-          draw() {
-            const o = 0.3 + (this.r - this.br) * 0.2;
-            ctx.beginPath();
-            ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-            ctx.fillStyle = `hsla(${this.hsl},${o})`;
-            ctx.fill();
-
-            // Glow for larger particles
-            if (this.r > this.br + 0.5) {
-              ctx.beginPath();
-              ctx.arc(this.x, this.y, this.r * 3, 0, Math.PI * 2);
-              ctx.fillStyle = `hsla(${this.hsl},${o * 0.12})`;
-              ctx.fill();
-            }
-          }
-        }
-
-        function resize() {
-          const hero = cvs.closest('.hero');
-          if (!hero) return;
-          const r = hero.getBoundingClientRect();
-          W = r.width; H = r.height;
-          cvs.width = W * devicePixelRatio;
-          cvs.height = H * devicePixelRatio;
-          cvs.style.width = W + 'px';
-          cvs.style.height = H + 'px';
-          ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
-        }
-
-        function initPts() { pts.length = 0; for (let i = 0; i < N; i++) pts.push(new P()); }
-
-        function conns() {
-          for (let i = 0; i < pts.length; i++) {
-            for (let j = i + 1; j < pts.length; j++) {
-              const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y;
-              const d = Math.sqrt(dx * dx + dy * dy);
-              if (d < CONN) {
-                const o = (1 - d / CONN) * 0.15;
-                ctx.beginPath();
-                ctx.moveTo(pts[i].x, pts[i].y);
-                ctx.lineTo(pts[j].x, pts[j].y);
-                ctx.strokeStyle = `hsla(200,90%,65%,${o})`;
-                ctx.lineWidth = 0.7;
-                ctx.stroke();
-              }
-            }
-          }
-        }
-
-        function frame() {
-          ctx.clearRect(0, 0, W, H);
-          pts.forEach(p => { p.update(); p.draw(); });
-          conns();
-          requestAnimationFrame(frame);
-        }
-
-        resize(); initPts(); frame();
-
-        window.addEventListener('resize', () => {
-          resize();
-          pts.forEach(p => { if (p.x > W) p.x = W * Math.random(); if (p.y > H) p.y = H * Math.random(); });
-        }, { passive: true });
-
-        document.addEventListener('pointermove', e => {
-          const hero = cvs.closest('.hero');
-          if (!hero) return;
-          const r = hero.getBoundingClientRect();
-          mx = e.clientX - r.left;
-          my = e.clientY - r.top;
-        }, { passive: true });
-
-        document.addEventListener('pointerleave', () => { mx = -1e3; my = -1e3; }, { passive: true });
-      }
-    }
-  </script>
-
-  <!-- Three.js 3D Scene -->
-  <script type="module">
-    const sc = document.getElementById('energyScene');
-    const st = sc?.closest('.spatial-stage');
-    const noMo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    if (sc && st && !noMo) {
-      import('https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js')
-        .then(THREE => {
-          const renderer = new THREE.WebGLRenderer({ canvas: sc, alpha: true, antialias: true });
-          renderer.setPixelRatio(Math.min(devicePixelRatio, 1.6));
-
-          const scene = new THREE.Scene();
-          const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
-          camera.position.set(0, 0.2, 7);
-
-          const group = new THREE.Group();
-          scene.add(group);
-
-          const loader = new THREE.TextureLoader();
-          const planes = [
-            { src: 'assets/torre-electrica.jpg', size: [1.6, 2.1], pos: [-2.15, 0.25, 0.2], rot: [0.02, 0.42, -0.08] },
-            { src: 'assets/paneles-solares.jpg', size: [2.65, 1.58], pos: [0.15, -0.28, -0.35], rot: [-0.03, -0.12, 0.02] },
-            { src: 'assets/energia-eolica.jpg', size: [2.2, 1.24], pos: [2.05, 0.42, 0.05], rot: [0.04, -0.46, 0.08] }
-          ];
-
-          const meshes = planes.map(p => {
-            const tex = loader.load(p.src);
-            tex.colorSpace = THREE.SRGBColorSpace;
-            const geo = new THREE.PlaneGeometry(p.size[0], p.size[1]);
-            const mat = new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.92, side: THREE.DoubleSide });
-            const mesh = new THREE.Mesh(geo, mat);
-            mesh.position.set(...p.pos);
-            mesh.rotation.set(...p.rot);
-            mesh.userData.bp = p.pos;
-            mesh.userData.br = p.rot;
-            group.add(mesh);
-            return mesh;
-          });
-
-          const lMat = new THREE.LineBasicMaterial({ color: 0x0ea5e9, transparent: true, opacity: 0.2 });
-          const lGeo = new THREE.BufferGeometry().setFromPoints([
-            new THREE.Vector3(-2.15, 0.25, 0.12),
-            new THREE.Vector3(0.15, -0.28, -0.48),
-            new THREE.Vector3(2.05, 0.42, -0.02)
-          ]);
-          group.add(new THREE.Line(lGeo, lMat));
-
-          const hGeo = new THREE.TorusGeometry(2.9, 0.005, 12, 120);
-          const hMat = new THREE.MeshBasicMaterial({ color: 0x0ea5e9, transparent: true, opacity: 0.12 });
-          const halo = new THREE.Mesh(hGeo, hMat);
-          halo.rotation.x = Math.PI / 2.55;
-          group.add(halo);
-
-          let px = 0, py = 0;
-
-          const rsz = () => {
-            const b = st.getBoundingClientRect();
-            const w = Math.max(b.width, 320), h = Math.max(b.height, 320);
-            renderer.setSize(w, h, false);
-            camera.aspect = w / h;
-            camera.updateProjectionMatrix();
-          };
-
-          window.addEventListener('resize', rsz, { passive: true });
-          window.addEventListener('pointermove', e => {
-            px = (e.clientX / innerWidth - 0.5) * 2;
-            py = (e.clientY / innerHeight - 0.5) * 2;
-          }, { passive: true });
-
-          rsz();
-          document.documentElement.classList.add('is-3d-ready');
-
-          const clock = new THREE.Clock();
-          renderer.setAnimationLoop(() => {
-            const t = clock.getElapsedTime();
-            const rect = st.getBoundingClientRect();
-            const sp = Math.min(1, Math.max(0, (innerHeight - rect.top) / (innerHeight + rect.height)));
-
-            group.rotation.y = -0.28 + sp * 0.55 + px * 0.07;
-            group.rotation.x = -0.06 + py * 0.035;
-            group.position.y = Math.sin(t * 0.5) * 0.05 + (sp - 0.5) * 0.14;
-            halo.rotation.z = t * 0.08;
-
-            meshes.forEach((m, i) => {
-              m.position.z = m.userData.bp[2] + Math.sin(t * 0.65 + i) * 0.09;
-              m.rotation.y = m.userData.br[1] + Math.sin(t * 0.45 + i) * 0.025 + px * 0.035;
-              m.rotation.x = m.userData.br[0] + py * 0.018;
-            });
-
-            renderer.render(scene, camera);
-          });
-        })
-        .catch(() => st.classList.add('scene-fallback-active'));
+      revealItems.forEach((item) => item.classList.add('is-visible'));
     }
   </script>
 </body>
